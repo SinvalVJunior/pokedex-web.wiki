@@ -1,0 +1,1 @@
+# PokédexWeb Frontend
