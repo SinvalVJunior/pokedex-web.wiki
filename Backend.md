@@ -1,0 +1,31 @@
+# Backend
+## Introduction
+
+The backend is written using Javascript and the Express framework. It is also integrated with a MongoDB cloud database and the PokeAPI service. You can see here how this was done.
+
+## Architecture
+
+The first thought while building the architecture was to make the application less dependent of the external services as possible. Since all the key information is elsewhere, the application needs to make request to get then all the time.
+
+### Basic Architecture view
+
+![Basic architecture](https://drive.google.com/file/d/191D5Vcnz7EcUkUJDPUwckgRUMFUQJXQN/view?usp=sharing)
+
+
+## Controller
+
+The Controller is responsible to communicate the correct response to the user and to call the service to get the requested data.
+
+## Service
+
+The Service is responsible for understanding the business logic, it knows where to look for the information and aggregate them.
+
+## External layers
+The external layers are a protection for the uncontrolled changes. If some external service or database is changed, this components can be easily replaced.
+### Client
+
+The Client is responsible for knowing how to communicate to the external services and how to build the entities for the application.
+
+### Repository
+
+The Repository is responsible for knowing how to communicate with the database.
