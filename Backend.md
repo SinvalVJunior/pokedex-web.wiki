@@ -9,7 +9,7 @@ The first thought while building the architecture was to make the application le
 
 ### Basic Architecture view
 
-![Basic architecture](https://drive.google.com/file/d/191D5Vcnz7EcUkUJDPUwckgRUMFUQJXQN/view?usp=sharing)
+![Basic architecture](https://github.com/SinvalVJunior/pokedex-web/blob/main/images/backend-architecture.svg)
 
 
 ## Controller
