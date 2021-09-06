@@ -26,7 +26,7 @@ The external layers are a protection for the uncontrolled changes. If some exter
 
 The Client is responsible for knowing how to communicate to the external services and how to build the entities for the application.
 
-* **PokeAPI Client:** A Pokémon data is divided in very different aspects (basic, species, evolution, habitats, etc). This client knows how to travel inside the API's data and get each information and build the Application's entity. Example: To get the evolution chain of a Pokémon, first you get their species stats, then you get the Evolution Chain of that Pokémon and you run an algorithm that travel's trough the chain and find the evolution.
+* **PokeAPI Client:** A Pokémon data is divided in very different aspects (basic, species, evolution, habitats, etc). This client knows how to travel inside the API's data and get each information and build the Application's entity. Example: To get the evolution chain of a Pokémon, first you get their species stats, then you get the Evolution Chain of that Pokémon and you run an algorithm that travels trough the chain and finds the evolution.
 
 ### Repository
 
