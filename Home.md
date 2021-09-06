@@ -6,6 +6,6 @@ PokedexWeb has a basic overall structure. The frontend app is responsible for th
 
 * [Frontend](https://github.com/SinvalVJunior/pokedex-web/wiki/Frontend)
 * [Backend](https://github.com/SinvalVJunior/pokedex-web/wiki/Backend)
-* Database
-* PokeAPI
+* [Database](https://docs.atlas.mongodb.com)
+* [PokeAPI](https://pokeapi.co)
 
