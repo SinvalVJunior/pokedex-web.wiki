@@ -28,7 +28,7 @@ This page allows the user to get new Pokémons. The Roullete game is entirely im
 ### Inventory
 
 This page is where the user can see their Pokémons. The Pokémon Card is expanded using the MaterialUI animations.
-* **Pokemon Stats Documentation:** The Pokémon's stats is divided in three different sources of information: The basic stats, the species stats and the evolution stats (this one is showed inside the species stats). All of then is obtained with a different algorithm, you can see more information about this in the backend Docs.
+* **Pokemon Stats Documentation:** The Pokémon's stats is divided in three different sources of information: The basic stats, the species stats and the evolution stats (this one is showed inside the species stats). All of then is obtained with a different algorithm, you can see more information about this in the [Backend Docs](https://github.com/SinvalVJunior/pokedex-web/wiki/Backend).
 
 
 
