@@ -19,7 +19,7 @@ The Home Page is a presentation page. This page describes what are the applicati
 The Login is responsible to authenticate the user and to create one if needed. A modal is displayed to the user if he/she wants to create a new user in the system.
 
 * **Creating a new user:** The "Create your account" button displays a form to register the user. Currently, only the user's Name, Email and a Password is requested, making the form concise and motivate the user to continue. To create a new user, a simple call is made to the backend, passing the user's input and a message is displayed confirming that the user was created successfully. 
-* **Login with A Facebook account:** The application is integrated with the Facebook authentication API. You can request access to the Facebook application registry to @SinvalVJunior with you want to add anything.
+* **Login with A Facebook account:** The application is integrated with the Facebook authentication API. You can request access to the Facebook application registry if you want to add anything.
 
 ### Play
 
